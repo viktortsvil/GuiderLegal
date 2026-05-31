@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guider Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --text: #1c1914;
+        --muted: #5c574c;
+        --border: #e0dcd0;
+        --bg: #f4f2ea;
+        --card: #fff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        line-height: 1.6;
+        color: var(--text);
+        background: var(--bg);
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 16px 48px;
+      }
+      article {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 24px;
+      }
+      h1 { margin-top: 0; font-size: 1.75rem; }
+      h2 { margin-top: 1.75rem; font-size: 1.15rem; }
+      p, li { color: var(--text); }
+      .meta { color: var(--muted); font-size: 0.95rem; }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.92rem;
+        margin: 12px 0;
+      }
+      th, td {
+        border: 1px solid var(--border);
+        padding: 8px 10px;
+        text-align: left;
+        vertical-align: top;
+      }
+      th { background: #f6f4ee; }
+      a { color: #2f6fed; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article>
+        <h1>Guider Privacy Policy</h1>
+        <p class="meta"><strong>Last updated:</strong> May 30, 2026</p>
+
+        <p>
+          Guider (“the app”) is a walking-tour app that finds nearby cultural and historical places and narrates them using AI-generated speech. This policy describes what information the app uses, where it goes, and what choices you have.
+        </p>
+
+        <h2>Summary</h2>
+        <ul>
+          <li>Guider has <strong>no user accounts</strong> and <strong>no backend servers</strong> operated by us.</li>
+          <li>Your <strong>location</strong> is used on your device to find nearby places.</li>
+          <li>Your <strong>OpenAI API key</strong> (if you choose to add one) is stored <strong>only on your device</strong>.</li>
+          <li>Place and map data come from public third-party services (Wikipedia, OpenStreetMap, and others).</li>
+          <li>We do <strong>not</strong> sell your data and do <strong>not</strong> run advertising or analytics SDKs in the app.</li>
+          <li>If Firebase is configured, we store <strong>anonymous usage stats</strong> and <strong>approximate location</strong> (city/country level).</li>
+        </ul>
+
+        <h2>Anonymous usage stats (optional — Firebase)</h2>
+        <p>
+          If Firebase is configured, Guider creates an <strong>anonymous user ID</strong> on your device (no sign-up). We may store approximate location (city/region/country), app preferences, and which places you listened to. Data is stored in <a href="https://firebase.google.com/support/privacy">Google Firebase</a>. If Firebase is not configured, no stats are uploaded.
+        </p>
+
+        <h2>Information the app uses</h2>
+
+        <h3>Location</h3>
+        <p>
+          Guider requests <strong>precise location while the app is in use</strong> to show your position on the map, search for nearby points of interest, and estimate distance to places. Location is <strong>not</strong> collected when the app is closed. The app does not use background location tracking.
+        </p>
+
+        <h3>OpenAI API key and settings (optional)</h3>
+        <p>
+          If you enter an OpenAI API key in Settings, it is saved locally on your device using your phone’s secure storage. The key is used <strong>directly from your device</strong> to OpenAI when you request narration or neural text-to-speech. We do not receive, store, or have access to your API key on any server we operate.
+        </p>
+
+        <h3>Session developer log (on device only)</h3>
+        <p>
+          The app includes an optional in-app “Session LLM log” that shows prompts and responses from the current session for debugging. This log stays <strong>in app memory on your device</strong> and is cleared when you close the app or tap Clear. It is <strong>not</strong> uploaded to us.
+        </p>
+
+        <h2>Information sent to third-party services</h2>
+        <p>When you use Guider, your device may send data to the services below. Each has its own privacy policy.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Purpose</th>
+              <th>Typical data sent</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google Firebase</strong> (optional)</td>
+              <td>Anonymous user ID, usage stats, approximate location</td>
+              <td>City/region/country, voice/language prefs, place listen history</td>
+            </tr>
+            <tr>
+              <td><strong>Wikipedia</strong> (Wikimedia)</td>
+              <td>Nearby place search and article summaries</td>
+              <td>Approximate coordinates, language preference, app user-agent</td>
+            </tr>
+            <tr>
+              <td><strong>OpenStreetMap / Overpass API</strong></td>
+              <td>Cultural POI search</td>
+              <td>Search area (coordinates + radius), app user-agent</td>
+            </tr>
+            <tr>
+              <td><strong>Nominatim</strong> (OSM Foundation)</td>
+              <td>Reverse geocoding (city/area name)</td>
+              <td>Coordinates, app user-agent</td>
+            </tr>
+            <tr>
+              <td><strong>OpenFreeMap</strong></td>
+              <td>Map tiles and style</td>
+              <td>Map viewport / tile requests (standard map usage)</td>
+            </tr>
+            <tr>
+              <td><strong>OpenAI</strong> (optional, with your key)</td>
+              <td>Tour script, web context for OSM places, neural TTS</td>
+              <td>Place names/descriptions, location context you trigger, generated audio requests</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          <strong>OpenAI:</strong> If you use narration features, content about places near you is sent to OpenAI using <strong>your</strong> API key under <strong>your</strong> OpenAI account terms. You are responsible for your OpenAI usage and billing.
+        </p>
+
+        <h2>What we do not collect</h2>
+        <p>
+          Guider does not include user registration, analytics SDKs, advertising networks, or a developer-operated database of your precise GPS tracks or API keys. If Firebase is enabled, anonymous usage stats and approximate location may be stored in Google Firebase as described above.
+        </p>
+
+        <h2>Data retention</h2>
+        <ul>
+          <li><strong>On your device:</strong> API keys and settings persist until you remove them or uninstall the app.</li>
+          <li><strong>Third parties:</strong> Retention is governed by each provider’s policies.</li>
+          <li><strong>Developer log:</strong> Cleared when you clear it or close the app.</li>
+        </ul>
+
+        <h2>Children’s privacy</h2>
+        <p>Guider is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+        <h2>Your choices</h2>
+        <ul>
+          <li><strong>Deny location permission:</strong> Nearby search and map features will not work fully.</li>
+          <li><strong>Skip OpenAI key:</strong> AI narration and OpenAI TTS will not work.</li>
+          <li><strong>Remove your key:</strong> Delete it in Settings or uninstall the app.</li>
+          <li><strong>Uninstall:</strong> Removes locally stored settings and keys.</li>
+        </ul>
+
+        <h2>Map and content attribution</h2>
+        <p>
+          Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Wikipedia content is available under <a href="https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use">Wikimedia terms</a>. Map rendering uses <a href="https://maplibre.org/">MapLibre</a> and <a href="https://openfreemap.org/">OpenFreeMap</a> style/tile services.
+        </p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          We may update this policy from time to time. The “Last updated” date at the top will change when we do. Continued use of the app after changes means you accept the updated policy.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          <strong>Contact:</strong> <a href="mailto:viktor.tsvil@gmail.com">viktor.tsvil@gmail.com</a>
+        </p>
+      </article>
+    </main>
+  </body>
+</html>
